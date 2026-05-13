@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background-color: #fff5ee;
+}
+
+/* HEADER */
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    color: white;
+    text-align: center;
+}
+
+header h1{
+    font-size: 50px;
+}
+
+header p{
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* NAVBAR */
+nav{
+    background-color: orange;
+    padding: 15px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li{
+    position: relative;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    display: block;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    background-color: #ff9933;
+    top: 40px;
+    left: 0;
+    min-width: 150px;
+}
+
+nav ul li:hover .submenu{
+    display: block;
+}
+
+.submenu li{
+    width: 100%;
+}
+
+/* REGISTER */
+.register{
+    text-align: center;
+    margin: 30px;
+}
+
+.register h2{
+    margin-bottom: 20px;
+}
+
+.register input{
+    padding: 10px;
+    width: 250px;
+    margin: 5px;
+}
+
+.register button{
+    padding: 10px 20px;
+    border: none;
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+}
+
+/* CARD MENU */
+.menu-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+
+    padding: 30px;
+}
+
+.card{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3{
+    margin-top: 15px;
+}
+
+.card p{
+    padding: 10px;
+}
+
+.card h4{
+    color: orange;
+    margin-bottom: 10px;
+}
+
+.card button{
+    padding: 10px 20px;
+    border: none;
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
